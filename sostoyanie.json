@@ -1,77 +1,9 @@
 {
  "poslednii": 60133013,
- "proekty": {},
- "chernovik": {
-  "id": "1797421721",
-  "shag": 5,
-  "svedeniya": {
+ "proekty": {
+  "1797421721": {
    "nazvanie": "Кр №3 C#",
-   "tip": "C# + УП",
-   "semestr": "",
-   "tema": "Кр №3 C#",
-   "opisanie": ""
-  },
-  "faily": [
-   {
-    "nazvanie": "MenedjerMenu.cs",
-    "put": "proekty/1797421721/faily/12.cs",
-    "razmer": 2689,
-    "nomer": 12
-   },
-   {
-    "nazvanie": "MyConnection.cs",
-    "put": "proekty/1797421721/faily/13.cs",
-    "razmer": 2438,
-    "nomer": 13
-   },
-   {
-    "nazvanie": "Klient.cs",
-    "put": "proekty/1797421721/faily/15.cs",
-    "razmer": 3984,
-    "nomer": 15
-   },
-   {
-    "nazvanie": "Avto.cs",
-    "put": "proekty/1797421721/faily/16.cs",
-    "razmer": 2979,
-    "nomer": 16
-   },
-   {
-    "nazvanie": "Zayavka.cs",
-    "put": "proekty/1797421721/faily/17.cs",
-    "razmer": 9515,
-    "nomer": 17
-   },
-   {
-    "nazvanie": "Authorization.cs",
-    "put": "proekty/1797421721/faily/18.cs",
-    "razmer": 1964,
-    "nomer": 18
-   },
-   {
-    "nazvanie": "avtorizacia.txt",
-    "put": "proekty/1797421721/faily/19.txt",
-    "razmer": 3376,
-    "nomer": 19
-   },
-   {
-    "nazvanie": "UpdateKlienta.cs",
-    "put": "proekty/1797421721/faily/20.cs",
-    "razmer": 1703,
-    "nomer": 20
-   },
-   {
-    "nazvanie": "AddKlienta.cs",
-    "put": "proekty/1797421721/faily/21.cs",
-    "razmer": 1358,
-    "nomer": 21
-   },
-   {
-    "nazvanie": "KlientMenu.cs",
-    "put": "proekty/1797421721/faily/22.cs",
-    "razmer": 1508,
-    "nomer": 22
-   }
-  ]
+   "data": "16.12.2026"
+  }
  }
 }
