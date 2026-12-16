@@ -1,5 +1,5 @@
 {
- "poslednii": 60133004,
+ "poslednii": 60133005,
  "proekty": {},
  "chernovik": {
   "id": "1797421721",
@@ -23,12 +23,6 @@
     "put": "proekty/1797421721/faily/13.cs",
     "razmer": 2438,
     "nomer": 13
-   },
-   {
-    "nazvanie": "Marka.cs",
-    "put": "proekty/1797421721/faily/14.cs",
-    "razmer": 742,
-    "nomer": 14
    }
   ]
  }
