@@ -3,8 +3,10 @@
  "proekty": {},
  "chernovik": {
   "id": "1797421721",
-  "shag": 0,
-  "svedeniya": {},
+  "shag": 1,
+  "svedeniya": {
+   "nazvanie": "Кр №3 C#"
+  },
   "faily": []
  }
 }
