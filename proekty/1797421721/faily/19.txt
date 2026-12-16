@@ -1,0 +1,104 @@
+        private void buttonVhod_Click(object sender, EventArgs e)
+        {
+            if(textBoxLogin.Text == "" || textBoxPassword.Text == "")
+            {
+                MessageBox.Show("Ошибка заполниете все поля!");
+                return;
+            }
+
+            string role = MyClass.MyConnection.Avtorizacia(textBoxLogin.Text, textBoxPassword.Text);
+            if(role == null)
+            {
+                MessageBox.Show("Ошибка такого пользователя нет!");
+                return;
+            }
+            else if(role == "Клиент")
+            {
+                MessageBox.Show("Добро пожадовать!");
+                return;
+            }
+            else
+            {
+                YchetZaivok ychetZaivok = new YchetZaivok();
+                ychetZaivok.Show();
+            }
+        }
+
+        static public string Avtorizacia(string login, string parol)
+        {
+            try
+            {
+                myCommand.CommandText = $"select id_klient from klient where login = '{login}' and parol = '{parol}'";
+                var result = myCommand.ExecuteScalar();
+                if (result != null)
+                {
+                    return "Клиент";
+                }
+
+                myCommand.CommandText = $"select id_sotrudnik from sotrudnik where login = '{login}' and parol = '{parol}'";
+                result = myCommand.ExecuteScalar();
+                if (result != null)
+                {
+                    return "Сотрудник";
+                }
+                return null;
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+
+
+
+        static public string Avtorization(string login, string password)
+        {
+            try
+            {
+                myCommand.CommandText = $@"select role from klient_chebikin where login = '{login}' and password = '{password}'";
+                var result = myCommand.ExecuteScalar();
+                if (result != null )
+                {
+                    return result.ToString();
+                }
+                else
+                {
+                    return null;
+                }
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+
+        private void buttonVhod_Click(object sender, EventArgs e)
+        {
+            string login = textBoxLogin.Text;
+            string password = textBoxPassword.Text;
+
+            if(textBoxLogin.Text == "" || textBoxPassword.Text == "")
+            {
+                MessageBox.Show("Заполните логин и пароль!");
+                return;
+            }
+
+            string role = MyClass.MyConnection.Avtorization(login, password);
+            if (role == null)
+            {
+                MessageBox.Show("Такого пользователя нет!");
+                return;
+            }
+            else if (role == "Менеджер")
+            {
+                MenedjerMenu menedjerMenu = new MenedjerMenu();
+                menedjerMenu.Show();
+            }
+            else
+            {
+                KlientMenu klientMenu = new KlientMenu(login);
+                klientMenu.Show();
+            }
+        }
